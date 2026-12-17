@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YILDIZ GYM Spor Salonu | İletişim</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">YILDIZ GYM</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="hizmetler.html">Hizmetler</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="iletisim.html" class="aktif">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>İletişim & Kayıt Formu</h1>
+        <p style="margin-bottom: 20px;">Sorularınız veya deneme antrenmanı için formu doldurabilirsiniz.</p>
+
+        <form action="tesekkurler.html" method="GET">
+            <div class="form-grup">
+                <label for="ad">Adınız Soyadınız:</label>
+                <input type="text" id="ad" name="ad" required placeholder="Örn: Gökdeniz Yıldız">
+            </div>
+
+            <div class="form-grup">
+                <label for="email">E-posta Adresiniz:</label>
+                <input type="email" id="email" name="email" required placeholder="orenekmail123@gmail.com">
+            </div>
+
+            <div class="form-grup">
+                <label for="paket">İlgilendiğiniz Paket:</label>
+                <select id="paket" name="paket">
+                    <option value="aylik">Aylık Standart</option>
+                    <option value="3aylik">3 Aylık Avantaj</option>
+                    <option value="6aylik">6 Aylık Plus</option>
+                    <option value="pt">Birebir PT</option>
+                </select>
+            </div>
+
+            <div class="form-grup">
+                <label for="mesaj">Mesajınız:</label>
+                <textarea id="mesaj" name="mesaj" rows="4" required placeholder="Mesajınızı buraya yazın..."></textarea>
+            </div>
+
+            <button type="submit" class="btn">Gönder</button>
+        </form>
+    </div>
+
+<footer>
+        <p>&copy; <span id="yil">2026</span> YILDIZ GYM. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
