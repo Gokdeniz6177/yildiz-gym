@@ -206,6 +206,7 @@ footer {
     .hero h1 {
         font-size: 26px;
     }
+	
 }@media (max-width: 480px) {
     .container { padding: 15px; }
     .hero { padding: 50px 15px; }
@@ -214,4 +215,25 @@ footer {
 }
 .tablo-kutu {
     overflow-x: auto;
+}
+.istatistikler {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.istatistik-kutu {
+    flex: 1;
+    min-width: 150px;
+    background: #1a1a1a;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.istatistik-kutu h2 {
+    color: #ff6600;
+    font-size: 32px;
 }
